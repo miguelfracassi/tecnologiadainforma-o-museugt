@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [{ "source": "/reportar-erro/:path*", "destination": "/reportar-erro.html" }],
+  "headers": [{ "source": "/adm/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }]
+}
