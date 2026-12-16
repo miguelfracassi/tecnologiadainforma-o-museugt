@@ -1,1 +1,38 @@
-{"cleanUrls":true,"headers":[{"headers":[{"key":"X-Robots-Tag","value":"noindex"}],"source":"/adm/:path*"}],"rewrites":[{"destination":"/reportar-erro","source":"/reportar-erro/:path*"}],"trailingSlash":false}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/password-reset/sucesso",
+      "destination": "/password-reset"
+    },
+    {
+      "source": "/password-reset/:email",
+      "destination": "/password-reset"
+    },
+    {
+      "source": "/reportar-erro/:path*",
+      "destination": "/reportar-erro"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/adm/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/password-reset/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}

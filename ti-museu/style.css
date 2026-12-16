@@ -48,3 +48,15 @@ th { color: var(--muted); font-size: 13px; }
 .tag { padding: 2px 8px; border-radius: 99px; background: #fff4e0; color: #8a4b00; font-size: 13px; white-space: nowrap; }
 .tag.ok { background: #e8f6ee; color: #177245; }
 @media (max-width: 600px) { .box { padding: 32px 22px; } h1 { font-size: 25px; } .top span { display: none; } }
+/* password-reset */
+.codigo { display: flex; gap: 14px; justify-content: center; margin: 0 0 24px; }
+.codigo input { width: 72px; height: 84px; border: 2px solid #9a9a9a; border-radius: 6px; text-align: center;
+  font-size: 40px; font-weight: 700; }
+.codigo input:focus { outline: 2px solid var(--red); outline-offset: -1px; }
+.btn.cinza { background: #e8e8e8; border-color: #bdbdbd; color: #333; }
+.btn.cinza:hover { background: #dcdcdc; border-color: #9a9a9a; }
+.detalhes { margin: 0 0 12px; padding: 16px 18px; border: 1px solid #bdbdbd; border-radius: 3px;
+  background: #f7f7f7; text-align: left; font-size: 16px; word-break: break-all; }
+.detalhes p { margin: 0 0 8px; }
+.detalhes p:last-child { margin: 0; }
+@media (max-width: 560px) { .box { padding: 32px 22px; } .codigo input { width: 62px; height: 74px; font-size: 34px; } }
